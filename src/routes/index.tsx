@@ -24,7 +24,7 @@ import { menu } from "@/data/menu";
 import hero1 from "@/assets/hero-1.jpg";
 import hero2 from "@/assets/hero-2.jpg";
 import hero3 from "@/assets/hero-3.jpg";
-import aboutImg from "@/assets/about.jpg";
+import aboutImg from "@/assets/about-uploaded.jpg.asset.json";
 import vibeImg from "@/assets/vibe.jpg";
 import dishPizza from "@/assets/dish-pizza.jpg";
 import dishPasta from "@/assets/dish-pasta.jpg";
