@@ -235,7 +235,7 @@ function Home() {
           <div className="relative">
             <span className="absolute -top-5 -left-5 h-16 w-24 border-t border-l border-primary/60" />
             <img
-              src={aboutImg}
+              src={aboutImg.url}
               alt="Warm, softly lit seating corner inside Cafe Mud & Mettle"
               loading="lazy"
               width={1200}
