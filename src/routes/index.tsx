@@ -30,7 +30,7 @@ import dishPizza from "@/assets/dish-pizza.jpg";
 import dishPasta from "@/assets/dish-pasta.jpg";
 import dishQuesadilla from "@/assets/dish-quesadilla.jpg";
 
-const TITLE = "Cafe Mud & Mettle — Mexican × Italian café in New Dindoli, Surat";
+const TITLE = "Cafe Mud & Mettle | Mexican & Italian Cafe";
 const DESCRIPTION =
   "A warm, low-lit café in New Dindoli, Surat for Mexican and Italian comfort food, live singing sessions and easy kerbside pickup. Open until around 11:30 PM.";
 
