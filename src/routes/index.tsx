@@ -110,7 +110,7 @@ function Home() {
     return () => window.clearInterval(id);
   }, [paused, next]);
 
-  const slide = slides[active];
+  const slide = slides[active] ?? slides[0]!;
   const totalItems = useMemo(
     () => menu.reduce((sum, cat) => sum + cat.items.length, 0),
     [],
