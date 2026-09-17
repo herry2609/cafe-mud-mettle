@@ -24,7 +24,6 @@ import { menu } from "@/data/menu";
 import hero1 from "@/assets/hero-1.jpg";
 import hero2 from "@/assets/hero-2.jpg";
 import hero3 from "@/assets/hero-3.jpg";
-import aboutImg from "@/assets/about-uploaded.jpg.asset.json";
 import vibeImg from "@/assets/vibe.jpg";
 import dishPizza from "@/assets/dish-pizza.jpg";
 import dishPasta from "@/assets/dish-pasta.jpg";
@@ -235,7 +234,7 @@ function Home() {
           <div className="relative">
             <span className="absolute -top-5 -left-5 h-16 w-24 border-t border-l border-primary/60" />
             <img
-              src={aboutImg.url}
+              src="/assets/cafe-mud-mettle-interior.avif"
               alt="Warm, softly lit seating corner inside Cafe Mud & Mettle"
               loading="lazy"
               width={1200}
